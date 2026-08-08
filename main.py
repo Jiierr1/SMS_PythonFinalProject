@@ -1,6 +1,6 @@
 from service.auth_service import AuthService
-from menu import admin_menu
-from studentMenu import student_menu
+from menu.admin_menu import admin_menu
+from menu.studentMenu import student_menu
 def main():
 
     auth = AuthService()

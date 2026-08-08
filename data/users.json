@@ -18,5 +18,26 @@
         "password": "123Easy##",
         "role": "student",
         "student_id": "2"
+    },
+    {
+        "id": 4,
+        "username": "",
+        "password": "",
+        "role": "student",
+        "student_id": ""
+    },
+    {
+        "id": 5,
+        "username": "chhorvy",
+        "password": "234",
+        "role": "admin",
+        "student_id": null
+    },
+    {
+        "id": 6,
+        "username": "vy",
+        "password": "34422",
+        "role": "student",
+        "student_id": "6"
     }
 ]

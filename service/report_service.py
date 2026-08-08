@@ -366,6 +366,47 @@ class ReportService:
                 tablefmt="grid"
             )
         )
+
+    # ==========================
+# SHOW ALL REPORTS
+# ==========================
+
+    def show_all_reports(self):
+
+        print("\n")
+        print("=" * 70)
+        print("                    ALL REPORTS")
+        print("=" * 70)
+
+        # 1. Total Students
+        self.total_students()
+
+        # 2. Total Courses
+        self.total_courses()
+
+        # 3. Total Enrollments
+        self.total_enrollments()
+
+        # 4. Students Per Course
+        self.students_per_course()
+
+        # 5. Grade Summary
+        self.grade_summary()
+
+        # 6. Average Grade
+        self.average_grade()
+
+        # 7. Attendance Summary
+        self.attendance_summary()
+
+        print("\n")
+        print("=" * 70)
+        print("                 END OF ALL REPORTS")
+        print("=" * 70)
+
+
+
+        # menu
     def report_menu():
 
         service = ReportService()
@@ -374,7 +415,7 @@ class ReportService:
 
             print("\n--------------------------------------------------------------")
             print("                         [REPORT MENU]")
-            print("----------------------------------------------------------------")
+            print("--------------------------------------------------------------")
 
             print("|            [1.] Total Students                              |")
             print("|            [2.] Total Courses                               |")
@@ -385,39 +426,57 @@ class ReportService:
             print("|            [7.] Attendance Summary                          |")
             print("|            [8.] Daily Attendance                            |")
             print("|            [9.] Monthly Attendance                          |")
-            print("|            [10.] Back                                       |")
+            print("|            [10.] Show All Reports                           |")
+            print("|            [11.] Back                                       |")
+
+            print("--------------------------------------------------------------")
 
             choice = input("Choose: ")
 
             if choice == "1":
+
                 service.total_students()
 
             elif choice == "2":
+
                 service.total_courses()
 
             elif choice == "3":
+
                 service.total_enrollments()
 
             elif choice == "4":
+
                 service.students_per_course()
 
             elif choice == "5":
+
                 service.grade_summary()
 
             elif choice == "6":
+
                 service.average_grade()
 
             elif choice == "7":
+
                 service.attendance_summary()
 
             elif choice == "8":
+
                 service.daily_report()
 
             elif choice == "9":
+
                 service.monthly_report()
 
             elif choice == "10":
+
+                service.show_all_reports()
+
+            elif choice == "11":
+
                 break
 
             else:
+
                 print("Invalid choice.")
