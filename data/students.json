@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": "1",
+        "name": "Men Chhorvy",
+        "gender": "Female",
+        "email": "menchhorvy3@gmail.com",
+        "phone": "0966624899"
+    },
+    {
+        "student_id": "2",
+        "name": "Seang JingErr",
+        "gender": "Femamle",
+        "email": " jingerr@gmail.com ",
+        "phone": "0988888888"
+    }
+]

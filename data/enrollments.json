@@ -1,0 +1,17 @@
+[
+    {
+        "student_id": "1",
+        "course_id": "1",
+        "enroll_date": "2026-08-08"
+    },
+    {
+        "student_id": "2",
+        "course_id": "2",
+        "enroll_date": "2026-08-08"
+    },
+    {
+        "student_id": "1",
+        "course_id": "2",
+        "enroll_date": "2026-08-08"
+    }
+]

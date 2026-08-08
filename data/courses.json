@@ -1,0 +1,14 @@
+[
+    {
+        "course_id": "1",
+        "course_name": "PHP",
+        "credit": 2,
+        "description": "Learn basic programning language with logic"
+    },
+    {
+        "course_id": "2",
+        "course_name": "Python",
+        "credit": 2,
+        "description": "Learng programming language to build basic to advace"
+    }
+]
